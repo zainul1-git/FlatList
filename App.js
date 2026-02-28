@@ -2,6 +2,9 @@
 
 import React, { useState } from "react";
 import { Text, View ,TextInput,Button, Alert, FlatList} from "react-native";
+import EmpForm from './assets/forms/Empform'
+import RadioChk from './assets/forms/RadioChk'
+
 
 
 //import { TextInput } from "react-native/types_generated/index";
@@ -47,7 +50,7 @@ const addEmployee=()=>{
 }
 
 const showEmp=()=>{
-  const data=employees.find(e=>e.name==name);
+  const data=employees.find(e=>e.name=name);
   //data=employees.find(e=>e.salary==salary)
   // data=employees.find(e=>e.cgpa==cgpa)
   // data=employees.find(e=>e.regno==regno)
@@ -129,7 +132,13 @@ const showEmp=()=>{
    
 
    
-   <View>
+
+
+   
+
+
+   
+    {/* <View>
     <Text style={{fontSize:40,textAlign:'center'}}>Employee Form</Text>
     
    </View>
@@ -184,7 +193,16 @@ const showEmp=()=>{
 
    <FlatList data={employees}
    renderItem={({item})=><Text style={{fontSize:25,margin:10,borderWidth:2}}>{item.name}|| {item.salary}||{item.regno}|| {item.cgpa}</Text>}></FlatList>
-  
+   
+ */}
+
+
+
+{/* <EmpForm/> */}
+<RadioChk></RadioChk>
+ 
+
+
 
 
     </View>
